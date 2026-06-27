@@ -1,0 +1,165 @@
+﻿Month,Year,Type,Product ID,Salesperson,Region,Sales,Units
+January,2022,Burgers,PRO-001,Julia,North,6356.00,3178
+January,2022,Fries,PRO-002,Paul,Central,8346.00,5564
+January,2022,Hot Dogs,PRO-003,Andy,Central,2211.00,2211
+January,2022,Burgers,PRO-001,Julia,Central,3160.00,1580
+January,2022,Ice Cream,PRO-004,Paul,Central,7204.00,7204
+February,2022,Burgers,PRO-001,Andy,Central,13246.00,6623
+February,2022,Fries,PRO-002,Julia,West,10390.50,6927
+February,2022,Hot Dogs,PRO-003,Paul,North,7281.00,7281
+February,2022,Burgers,PRO-001,Julia,West,14678.00,7339
+February,2022,Ice Cream,PRO-004,Julia,West,4046.00,4046
+February,2022,Burgers,PRO-001,Paul,West,11044.00,5522
+March,2022,Fries,PRO-002,Andy,Central,7755.00,5170
+March,2022,Hot Dogs,PRO-003,Andy,Central,3535.00,3535
+March,2022,Burgers,PRO-001,Julia,West,8818.00,4409
+March,2022,Ice Cream,PRO-004,Paul,Central,4085.00,4085
+March,2022,Burgers,PRO-001,Julia,North,14598.00,7299
+March,2022,Fries,PRO-002,Julia,Central,9486.00,6324
+March,2022,Hot Dogs,PRO-003,Paul,West,2823.00,2823
+April,2022,Burgers,PRO-001,Andy,North,3954.00,1977
+April,2022,Ice Cream,PRO-004,Andy,West,3785.00,3785
+April,2022,Burgers,PRO-001,Julia,West,10612.00,5306
+April,2022,Fries,PRO-002,Paul,West,6313.50,4209
+April,2022,Hot Dogs,PRO-003,Julia,West,2164.00,2164
+April,2022,Burgers,PRO-001,Andy,North,12328.00,6164
+April,2022,Ice Cream,PRO-004,Andy,West,6516.00,6516
+April,2022,Burgers,PRO-001,Julia,West,14960.00,7480
+May,2022,Fries,PRO-002,Paul,North,3534.00,2356
+May,2022,Hot Dogs,PRO-003,Paul,North,5332.00,5332
+May,2022,Burgers,PRO-001,Paul,North,13972.00,6986
+May,2022,Ice Cream,PRO-004,Julia,West,6741.00,6741
+May,2022,Burgers,PRO-001,Andy,Central,17370.00,8685
+May,2022,Fries,PRO-002,Andy,Central,10815.00,7210
+May,2022,Hot Dogs,PRO-003,Julia,Central,5429.00,5429
+May,2022,Burgers,PRO-001,Paul,North,14358.00,7179
+May,2022,Ice Cream,PRO-004,Paul,North,5988.00,5988
+May,2022,Burgers,PRO-001,Paul,North,17092.00,8546
+May,2022,Fries,PRO-002,Julia,North,4596.00,3064
+May,2022,Hot Dogs,PRO-003,Andy,North,4397.00,4397
+May,2022,Burgers,PRO-001,Andy,West,9152.00,4576
+June,2022,Ice Cream,PRO-004,Julia,West,6403.00,6403
+June,2022,Burgers,PRO-001,Paul,North,3560.00,1780
+June,2022,Burgers,PRO-001,Julia,North,5672.00,2836
+June,2022,Fries,PRO-002,Paul,Central,12615.00,8410
+June,2022,Hot Dogs,PRO-003,Andy,Central,5914.00,5914
+June,2022,Burgers,PRO-001,Julia,Central,15494.00,7747
+June,2022,Ice Cream,PRO-004,Paul,Central,3397.00,3397
+July,2022,Burgers,PRO-001,Andy,Central,6040.00,3020
+July,2022,Fries,PRO-002,Julia,West,3127.50,2085
+July,2022,Hot Dogs,PRO-003,Paul,North,4671.00,4671
+July,2022,Burgers,PRO-001,Julia,West,8248.00,4124
+July,2022,Ice Cream,PRO-004,Julia,West,8712.00,8712
+July,2022,Burgers,PRO-001,Paul,West,9710.00,4855
+July,2022,Fries,PRO-002,Andy,Central,4819.50,3213
+August,2022,Hot Dogs,PRO-003,Andy,Central,8028.00,8028
+August,2022,Burgers,PRO-001,Julia,West,15602.00,7801
+August,2022,Ice Cream,PRO-004,Paul,Central,8614.00,8614
+August,2022,Burgers,PRO-001,Julia,North,17812.00,8906
+August,2022,Fries,PRO-002,Julia,Central,11697.00,7798
+August,2022,Hot Dogs,PRO-003,Paul,West,3963.00,3963
+August,2022,Burgers,PRO-001,Andy,North,4768.00,2384
+August,2022,Ice Cream,PRO-004,Andy,West,6077.00,6077
+September,2022,Burgers,PRO-001,Julia,West,3326.00,1663
+September,2022,Fries,PRO-002,Paul,West,11511.00,7674
+September,2022,Hot Dogs,PRO-003,Julia,West,6309.00,6309
+September,2022,Burgers,PRO-001,Andy,North,15222.00,7611
+September,2022,Ice Cream,PRO-004,Andy,West,8006.00,8006
+September,2022,Burgers,PRO-001,Julia,West,14578.00,7289
+October,2022,Fries,PRO-002,Paul,North,2305.50,1537
+October,2022,Hot Dogs,PRO-003,Paul,North,4494.00,4494
+October,2022,Burgers,PRO-001,Paul,North,10442.00,5221
+October,2022,Ice Cream,PRO-004,Julia,West,1597.00,1597
+October,2022,Burgers,PRO-001,Andy,Central,17234.00,8617
+October,2022,Fries,PRO-002,Andy,Central,6423.00,4282
+November,2022,Hot Dogs,PRO-003,Julia,Central,6358.00,6358
+November,2022,Burgers,PRO-001,Paul,North,12240.00,6120
+November,2022,Ice Cream,PRO-004,Paul,North,3352.00,3352
+November,2022,Burgers,PRO-001,Paul,North,6576.00,3288
+November,2022,Fries,PRO-002,Julia,North,4194.00,2796
+December,2022,Hot Dogs,PRO-003,Andy,North,2759.00,2759
+December,2022,Burgers,PRO-001,Andy,West,8970.00,4485
+December,2022,Ice Cream,PRO-004,Julia,West,8971.00,8971
+December,2022,Burgers,PRO-001,Paul,North,3164.00,1582
+January,2023,Burgers,PRO-001,Julia,North,6954.00,3477
+January,2023,Fries,PRO-002,Paul,Central,6916.50,4611
+January,2023,Hot Dogs,PRO-003,Andy,Central,3962.00,3962
+January,2023,Burgers,PRO-001,Julia,Central,14606.00,7303
+January,2023,Ice Cream,PRO-004,Paul,Central,4938.00,4938
+February,2023,Burgers,PRO-001,Andy,Central,9422.00,4711
+February,2023,Fries,PRO-002,Julia,West,4672.50,3115
+February,2023,Hot Dogs,PRO-003,Paul,North,7426.00,7426
+February,2023,Burgers,PRO-001,Julia,West,10204.00,5102
+February,2023,Ice Cream,PRO-004,Julia,West,8044.00,8044
+February,2023,Burgers,PRO-001,Paul,West,5394.00,2697
+March,2023,Fries,PRO-002,Andy,Central,11998.50,7999
+March,2023,Hot Dogs,PRO-003,Andy,Central,2532.00,2532
+March,2023,Burgers,PRO-001,Julia,West,4452.00,2226
+March,2023,Ice Cream,PRO-004,Paul,Central,4704.00,4704
+March,2023,Burgers,PRO-001,Julia,North,17180.00,8590
+March,2023,Fries,PRO-002,Julia,Central,8317.50,5545
+March,2023,Hot Dogs,PRO-003,Paul,West,4466.00,4466
+April,2023,Burgers,PRO-001,Andy,North,7204.00,3602
+April,2023,Ice Cream,PRO-004,Andy,West,4527.00,4527
+April,2023,Burgers,PRO-001,Julia,West,5040.00,2520
+April,2023,Fries,PRO-002,Paul,West,10089.00,6726
+April,2023,Hot Dogs,PRO-003,Julia,West,2849.00,2849
+April,2023,Burgers,PRO-001,Andy,North,7216.00,3608
+April,2023,Ice Cream,PRO-004,Andy,West,8923.00,8923
+April,2023,Burgers,PRO-001,Julia,West,11448.00,5724
+May,2023,Fries,PRO-002,Paul,North,13143.00,8762
+May,2023,Hot Dogs,PRO-003,Paul,North,6391.00,6391
+May,2023,Burgers,PRO-001,Paul,North,7278.00,3639
+May,2023,Ice Cream,PRO-004,Julia,West,8026.00,8026
+May,2023,Burgers,PRO-001,Andy,Central,4728.00,2364
+May,2023,Fries,PRO-002,Andy,Central,10386.00,6924
+May,2023,Hot Dogs,PRO-003,Julia,Central,8005.00,8005
+May,2023,Burgers,PRO-001,Paul,North,3262.00,1631
+May,2023,Ice Cream,PRO-004,Paul,North,8760.00,8760
+May,2023,Burgers,PRO-001,Paul,North,3656.00,1828
+May,2023,Fries,PRO-002,Julia,North,5364.00,3576
+May,2023,Hot Dogs,PRO-003,Andy,North,3603.00,3603
+May,2023,Burgers,PRO-001,Andy,West,15218.00,7609
+June,2023,Ice Cream,PRO-004,Julia,West,5049.00,5049
+June,2023,Burgers,PRO-001,Paul,North,3106.00,1553
+June,2023,Burgers,PRO-001,Julia,North,15122.00,7561
+June,2023,Fries,PRO-002,Paul,Central,3769.50,2513
+June,2023,Hot Dogs,PRO-003,Andy,Central,8688.00,8688
+June,2023,Burgers,PRO-001,Julia,Central,12050.00,6025
+June,2023,Ice Cream,PRO-004,Paul,Central,4696.00,4696
+July,2023,Burgers,PRO-001,Andy,Central,3178.00,1589
+July,2023,Fries,PRO-002,Julia,West,3030.00,2020
+July,2023,Hot Dogs,PRO-003,Paul,North,3236.00,3236
+July,2023,Burgers,PRO-001,Julia,West,6670.00,3335
+July,2023,Ice Cream,PRO-004,Julia,West,4712.00,4712
+July,2023,Burgers,PRO-001,Paul,West,14938.00,7469
+July,2023,Fries,PRO-002,Andy,Central,11343.00,7562
+August,2023,Hot Dogs,PRO-003,Andy,Central,8593.00,8593
+August,2023,Burgers,PRO-001,Julia,West,15646.00,7823
+August,2023,Ice Cream,PRO-004,Paul,Central,5017.00,5017
+August,2023,Burgers,PRO-001,Julia,North,11072.00,5536
+August,2023,Fries,PRO-002,Julia,Central,7648.50,5099
+August,2023,Hot Dogs,PRO-003,Paul,West,1594.00,1594
+August,2023,Burgers,PRO-001,Andy,North,10180.00,5090
+August,2023,Ice Cream,PRO-004,Andy,West,5555.00,5555
+September,2023,Burgers,PRO-001,Julia,West,14004.00,7002
+September,2023,Fries,PRO-002,Paul,West,5211.00,3474
+September,2023,Hot Dogs,PRO-003,Julia,West,2902.00,2902
+September,2023,Burgers,PRO-001,Andy,North,5108.00,2554
+September,2023,Ice Cream,PRO-004,Andy,West,2336.00,2336
+September,2023,Burgers,PRO-001,Julia,West,3940.00,1970
+October,2023,Fries,PRO-002,Paul,North,5847.00,3898
+October,2023,Hot Dogs,PRO-003,Paul,North,4594.00,4594
+October,2023,Burgers,PRO-001,Paul,North,16526.00,8263
+October,2023,Ice Cream,PRO-004,Julia,West,3897.00,3897
+October,2023,Burgers,PRO-001,Andy,Central,10846.00,5423
+October,2023,Fries,PRO-002,Andy,Central,12088.50,8059
+November,2023,Hot Dogs,PRO-003,Julia,Central,7187.00,7187
+November,2023,Burgers,PRO-001,Paul,North,16976.00,8488
+November,2023,Ice Cream,PRO-004,Paul,North,6302.00,6302
+November,2023,Burgers,PRO-001,Paul,North,7266.00,3633
+November,2023,Fries,PRO-002,Julia,North,12210.00,8140
+December,2023,Hot Dogs,PRO-003,Andy,North,2740.00,2740
+December,2023,Burgers,PRO-001,Andy,West,5384.00,2692
+December,2023,Ice Cream,PRO-004,Julia,West,8819.00,8819
+December,2023,Burgers,PRO-001,Paul,North,16060.00,8030
